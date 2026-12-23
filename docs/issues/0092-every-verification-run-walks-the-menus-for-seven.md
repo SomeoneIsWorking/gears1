@@ -18,7 +18,7 @@ the only way either emulator reaches gameplay. Two costs follow:
   interior, is not reachable at all.
 
 The fix is not a faster walk. It is to reverse-engineer the engine's own map
-load and ask for a scene directly. The map-change chain follows GEngine
+load and ask for a scene directly. The map-change chain follows g_Engine
 (0x82BED138) and the local player from the control channel.
 
 Still open: the commit step is not identified, and the ORACLE side needs a

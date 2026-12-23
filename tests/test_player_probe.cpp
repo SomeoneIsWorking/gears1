@@ -36,7 +36,7 @@ constexpr std::uint32_t kDrone = 0x475DD200U;
 FakeGuest PlayingGuest()
 {
     FakeGuest guest;
-    guest.Put(kGEngineAddress, kEngine);
+    guest.Put(kEngineAddress, kEngine);
     guest.Put(kEngine + kEngineGamePlayersOffset, kPlayers);
     guest.Put(kEngine + kEngineGamePlayersOffset + 4U, 1U);
     guest.Put(kPlayers, kPlayer);
@@ -134,8 +134,8 @@ int main()
     no_player.Put(kEngine + kEngineGamePlayersOffset + 4U, 0U);
     RequireRefused(no_player, "no local player");
     FakeGuest no_engine = PlayingGuest();
-    no_engine.Put(kGEngineAddress, 0U);
-    RequireRefused(no_engine, "GEngine");
+    no_engine.Put(kEngineAddress, 0U);
+    RequireRefused(no_engine, "the engine at 0x82BED138 is null");
     FakeGuest no_controller = PlayingGuest();
     no_controller.Put(kPlayer + kPlayerControllerOffset, 0U);
     RequireRefused(no_controller, "the player's controller at 0x4271CEC0 is null");

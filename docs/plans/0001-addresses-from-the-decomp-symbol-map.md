@@ -32,7 +32,7 @@ address and field offset from constants generated from `extern/gears1-decomp/con
 3. **Named addresses**, in this order, each taking the map's name
    ([the differences](../../extern/gears1-decomp/docs/our-names.md)):
    1. `runtime/titles/gears1/audio_mix.h`: `AudioMix`
-   2. `guest_chain.h`: `GEngine`; `navigation_probe.h`: the four vtables
+   2. `guest_chain.h`: `g_Engine`; `navigation_probe.h`: the four vtables
    3. `bugcheck_policy.cpp`: `doexit_BugCheckReturn`; `gpu_diagnostics_profile.cpp`: `g_VdGlobalDevice`
    4. `tests/`: `test_gears1_real_leaf.cpp`, `test_gears1_dynarec_boundary.cpp`, `test_bugcheck_policy.cpp`,
       `test_gpu_diagnostics_profile.cpp`

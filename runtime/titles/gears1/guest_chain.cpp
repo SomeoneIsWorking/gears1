@@ -67,7 +67,7 @@ bool ChainReader::LocalController(std::uint32_t &controller)
     std::uint32_t player_count = 0;
     std::uint32_t players = 0;
     std::uint32_t player = 0;
-    if (!Object(kGEngineAddress, "GEngine", engine) ||
+    if (!Object(kEngineAddress, "the engine", engine) ||
         !Word(engine + kEngineGamePlayersOffset + 4U, "the engine's player count", player_count))
     {
         return false;

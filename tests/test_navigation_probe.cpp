@@ -61,7 +61,7 @@ void PutPath(FakeGuest &guest, std::uint32_t spec, std::uint32_t start, std::uin
 FakeGuest LevelGuest()
 {
     FakeGuest guest;
-    guest.Put(kGEngineAddress, kEngine);
+    guest.Put(kEngineAddress, kEngine);
     guest.Put(kEngine + kEngineGamePlayersOffset, kPlayers);
     guest.Put(kEngine + kEngineGamePlayersOffset + 4U, 1U);
     guest.Put(kPlayers, kPlayer);
