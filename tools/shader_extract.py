@@ -3,7 +3,7 @@
 
 Container layout, derived from the two built-ins embedded in the XEX and
 cross-checked against several hundred containers in the cooked UE3 packages
-(see docs/d3d-seam.md section 3):
+(see extern/gears1-decomp/docs/notes/d3d.md, "Shader containers"):
 
     +0x00  u32  magic 0x102A11tt   tt = 0 pixel shader, 1 vertex shader
     +0x04  u32  headerSize         offset of the data blob from container start

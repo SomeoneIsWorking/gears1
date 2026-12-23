@@ -5,14 +5,13 @@ Guest addresses recovered from Ghidra, traces, and the runtime are addresses in
 the image as the XEX loader leaves it at the image base: the decompressed
 basefile, copied flat. ``x360-xex-inspect --image-out`` writes exactly that.
 
-The loader does NOT move a section to its PE ``VirtualAddress``. Gears 1's
-``.text`` claims ``VirtualAddress`` 0x170000 but sits at raw offset 0x16B200,
-0x4E00 lower, and later sections sit further still from their claimed
-addresses. A copy re-laid by ``VirtualAddress`` therefore decodes a different,
-plausible-looking function at every address at or above ``.text``. That
-re-laid copy was once treated as authoritative and moved two recorded
-addresses by 0x4E00; the runtime disproved it (see instrument I067). This
-loader refuses it by name.
+That basefile already has every section at its PE ``VirtualAddress``: Gears 1's
+``.text`` starts at 0x170000. ``PointerToRawData`` (0x16B200, 0x4E00 lower)
+describes the linker's file, not the basefile. Moving the sections again "from
+raw offset to VirtualAddress" shifts everything from ``.text`` on by 0x4E00 and
+decodes a different, plausible-looking function at each address. That re-laid
+copy was once treated as authoritative; the runtime disproved it. This loader
+refuses it by name (extern/gears1-decomp/docs/notes/image.md).
 
 The discriminator is exact for any image in which a section's
 ``VirtualAddress`` differs from its raw offset: the re-laid copy is exactly
@@ -84,9 +83,9 @@ def load_guest_image(path: str | Path = DEFAULT_IMAGE) -> bytes:
         va, raw = displaced[0]
         raise GuestImageError(
             f"guest image {image_path} is SizeOfImage={size_of_image} bytes with its "
-            f"sections moved to their PE VirtualAddress (the first moved section "
-            f"claims {va:#x} but its bytes belong at raw offset {raw:#x}); no loader "
-            f"lays an image out this way. Rebuild the loaded image with: {BUILD_COMMAND}"
+            f"sections moved a second time, from raw offset {raw:#x} to VirtualAddress "
+            f"{va:#x} for the first; the loaded image already has them there."
+            f" Rebuild the loaded image with: {BUILD_COMMAND}"
         )
     return data
 

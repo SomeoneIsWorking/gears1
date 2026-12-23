@@ -14,7 +14,7 @@ namespace gears::titles::gears1
 {
 
 // Where the retail image's engine keeps its local player, measured in the
-// running title (docs/re-frontier.md, "Local player"). Each offset is into the
+// running title (extern/gears1-decomp docs/notes/engine.md). Each offset is into the
 // object the previous step names.
 inline constexpr std::uint32_t kGEngineAddress = 0x82BED138U;
 // UEngine: GamePlayers, a TArray of ULocalPlayer pointers (data, count).

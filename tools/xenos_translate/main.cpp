@@ -6,7 +6,7 @@
 // into a rendering path.
 //
 // Input files are whole containers as written by tools/shader_extract.py; the
-// container layout is documented there and in docs/d3d-seam.md.
+// container layout is documented there and in extern/gears1-decomp/docs/notes/d3d.md.
 
 #include <cstdint>
 #include <cstdio>

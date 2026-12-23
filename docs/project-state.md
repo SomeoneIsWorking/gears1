@@ -3,7 +3,8 @@
 `verified` = exercised by the cited test or recorded real-title evidence;
 `partial` names the gap; `missing` = no product implementation exists.
 
-The RE evidence chain behind these states is in `docs/re-frontier.md`.
+The decomp of this exact build is [gears1-decomp](https://github.com/SomeoneIsWorking/gears1-decomp), pinned at
+`extern/gears1-decomp`: symbol map, notes and RE frontier.
 
 | ID | Capability | State | Evidence or gap |
 |---|---|---|---|

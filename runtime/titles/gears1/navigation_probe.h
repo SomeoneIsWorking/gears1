@@ -12,7 +12,7 @@ namespace gears::titles::gears1
 {
 
 // The level's navigation graph as the engine's path finder holds it, measured
-// in the running title (docs/re-frontier.md, "Navigation graph").
+// in the running title (extern/gears1-decomp docs/notes/engine.md).
 // WorldInfo: the first navigation point; each point links to the next.
 inline constexpr std::uint32_t kWorldInfoNavigationListOffset = 0x320U;
 inline constexpr std::uint32_t kNavigationNextOffset = 0x208U;
@@ -81,7 +81,7 @@ struct NavigationPoint
     std::array<float, 3> location{};
     // The point's yaw in engine units (65536 a turn); a cover slot's is the
     // direction its cover faces: each of sp_prison_p's 140 slots beside a
-    // mantle faced within 16 degrees of the far side (docs/re-frontier.md).
+    // mantle faced within 16 degrees of the far side (gears1-decomp engine.md).
     std::uint16_t yaw = 0;
     std::vector<NavigationPath> paths;
 };

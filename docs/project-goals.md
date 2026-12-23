@@ -1,7 +1,7 @@
 # Project goals
 
 These goals define durable product outcomes. `docs/project-state.md` records
-current coverage, `docs/re-frontier.md` records the evidence chain, the codemap
+current coverage, `extern/gears1-decomp` holds what is known of the game, the codemap
 records ownership, and issues record atomic work.
 
 ## G001 — Ship one shared native/dynarec GearsUE3 engine

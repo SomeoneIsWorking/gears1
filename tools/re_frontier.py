@@ -39,13 +39,13 @@ import os
 import re
 import sys
 
-# The roadmap lives at <repo>/docs/re-frontier.md by default (this file at
-# <repo>/tools/re_frontier.py). Override with $RE_FRONTIER_ROADMAP so the same
+# The roadmap lives in the pinned decomp, <repo>/extern/gears1-decomp/docs/re-frontier.md,
+# by default (this file at <repo>/tools/re_frontier.py). Override with $RE_FRONTIER_ROADMAP so the same
 # generic tool can run in-place from a global skill dir against any project.
 ROADMAP = os.environ.get(
     "RE_FRONTIER_ROADMAP",
     os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                 "docs", "re-frontier.md"))
+                 "extern", "gears1-decomp", "docs", "re-frontier.md"))
 
 STATUS_EMOJI = {
     "re-verified": "✅",

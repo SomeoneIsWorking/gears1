@@ -24,6 +24,9 @@ Gears title/revision adapters + GearsUE3
   title-specific work on Gears 2 or 3.
 - `runtime/engine` (the paused native UE3 engine) stays in the tree but is not
   extended.
+- What is known of the game itself lives in the decomp of this exact image, pinned at
+  `extern/gears1-decomp`: names, field offsets, notes, prior art, RE frontier. A finding is
+  committed there first and the submodule bumped in the port change that uses it.
 
 ## Distribution boundary
 

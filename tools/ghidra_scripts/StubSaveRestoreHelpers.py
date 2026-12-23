@@ -22,9 +22,9 @@ BLR = array([0x4e, -0x80, 0x00, 0x20], "b")  # blr = 0x4E800020
 
 # Exact Gears 1 save/restore helper ranges recovered from the authenticated image.
 RANGES = [
-    (0x828D27E0, 0x828D2850),  # __savegprlr_14 .. __restgprlr_* tail
-    (0x828D4200, 0x828D4290),  # __savefpr_14   .. __restfpr_* tail
-    (0x828D7860, 0x828D7BE0),  # __savevmx_14   .. __restvmx_64 tail
+    (0x828D27E0, 0x828D2884),  # __savegprlr_14 .. __restgprlr_* tail
+    (0x828D4200, 0x828D4298),  # __savefpr_14   .. __restfpr_* tail
+    (0x828D7860, 0x828D7D90),  # __savevmx_14   .. __restvmx_64 tail
 ]
 
 af = currentProgram.getAddressFactory().getDefaultAddressSpace()

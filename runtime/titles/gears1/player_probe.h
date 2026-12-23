@@ -11,8 +11,8 @@
 namespace gears::titles::gears1
 {
 
-// Offsets measured in the running title (docs/re-frontier.md, "Local
-// player"), each into the object the previous step names.
+// Offsets measured in the running title (extern/gears1-decomp
+// docs/notes/engine.md), each into the object the previous step names.
 
 // Controller: the possessed pawn, null while the player is dead.
 inline constexpr std::uint32_t kControllerPawnOffset = 0x1A0U;

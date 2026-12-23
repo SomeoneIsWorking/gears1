@@ -79,8 +79,9 @@ cannot generate, build, or select the removed product.
 The local `shared/ue3` checkout is developer reference material, not one of
 these runtime layers. No product may compile, link, package, copy, or require it.
 
-`docs/codemap.md` maps existing and target locations. `docs/re-frontier.md`
-records what has and has not been reverse-engineered. Atomic work is in
+`docs/codemap.md` maps existing and target locations. `extern/gears1-decomp`
+([gears1-decomp](https://github.com/SomeoneIsWorking/gears1-decomp)) holds what is known of the
+game itself: the symbol map, notes, prior art and the RE frontier. Atomic work is in
 `docs/issues/`.
 
 ## Third-party code and licence

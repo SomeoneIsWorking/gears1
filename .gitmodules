@@ -5,3 +5,6 @@
 	path = extern/ffmpeg-xmaframes
 	url = https://github.com/has207/FFmpeg.git
 	branch = xmaframes
+[submodule "extern/gears1-decomp"]
+	path = extern/gears1-decomp
+	url = https://github.com/SomeoneIsWorking/gears1-decomp
