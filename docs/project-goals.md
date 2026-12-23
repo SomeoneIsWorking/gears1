@@ -40,8 +40,8 @@ be the runtime authority.
   `jit-common` machinery.
 - `x360ue3` depends only on `x360port` interfaces and owns reusable UE3 Xbox
   ABI/RHI/lifetime contracts. `GearsUE3` owns all Gears-family behavior and
-  exact title/revision bindings. The local `shared/ue3` reference checkout is
-  not a build, runtime, packaging, or distribution dependency.
+  exact title/revision bindings. Epic's UE3 source is not
+  used, not even to read.
 - Shared engine/platform code contains no Gears 1 address, hash, or revision
   policy.
 - Gears 1 is completed before title-specific implementation begins for another
@@ -85,8 +85,8 @@ certify this boundary.
   runnable comparison arm.
 - Unknown revisions, missing typed imports, stale override/cache state, and
   fallback reasons outside the bounded policy refuse with exact context.
-- Private UE3 source contributes no public code or mechanically translated
-  expression.
+- Private UE3 source is not read and contributes nothing: no code, name or
+  layout.
 
 ### Non-goals
 

@@ -28,9 +28,9 @@ or performance evidence.
 The future `x360ue3` owns only independently authored UE3-on-Xbox interfaces
 proven from a running title: versioned ABIs, RHI semantic operations, binding
 schemas, and object/resource/thread/frame lifetimes. It contains no Gears
-address, hash, navigation, pass policy, or gameplay behavior. The local
-`shared/ue3` tree is reference material only and is never compiled, copied,
-linked, packaged, or required.
+address, hash, navigation, pass policy, or gameplay behavior. Epic's
+Unreal Engine 3 source is not used: it is not read, and no name or layout is
+taken from it.
 
 This repository owns Gears-family native subsystems and exact title adapters.
 Gears 1 is the active conformance target. Its asset-free discriminator maps an
