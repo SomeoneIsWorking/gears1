@@ -29,8 +29,7 @@ The future `x360ue3` owns only independently authored UE3-on-Xbox interfaces
 proven from a running title: versioned ABIs, RHI semantic operations, binding
 schemas, and object/resource/thread/frame lifetimes. It contains no Gears
 address, hash, navigation, pass policy, or gameplay behavior. Epic's
-Unreal Engine 3 source is not used: it is not read, and no name or layout is
-taken from it.
+Unreal Engine 3 code never reaches a public repository.
 
 This repository owns Gears-family native subsystems and exact title adapters.
 Gears 1 is the active conformance target. Its asset-free discriminator maps an

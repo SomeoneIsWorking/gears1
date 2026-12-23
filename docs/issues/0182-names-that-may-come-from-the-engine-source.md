@@ -1,7 +1,7 @@
 ---
 id: 182
 title: Names in the native engine that may come from Epic's source
-status: open
+status: resolved
 symptom: the package and asset readers name fields they skip, or cannot tell apart from the data, with no evidence noted beside them
 tags: engine,provenance
 state_items: S022
@@ -9,8 +9,10 @@ created: 2026-12-23
 updated: 2026-12-23
 ---
 
-Epic's Unreal Engine 3 source is off limits (the user, 2026-12-23). A name has to come from the game's files, the running title or
-documentation Epic published, or be made up here. This list was made from the names and the evidence beside them, checked against the
+Closed 2026-12-23 as not needed: the user's rule is that Epic's Unreal Engine 3 code never reaches a public repository, and a name
+alone is not Epic's code. The list below is kept for whoever wants the evidence noted.
+
+This list was made from the names and the evidence beside them, checked against the
 strings of `default.xex` and the name tables of the disc's `Core`, `Engine`, `GameFramework` and `WarfareGame` packages. The source
 was not opened to compare.
 
@@ -39,7 +41,7 @@ Some of these are common knowledge among modding tools for the engine, and some 
 Class and property names (`ModelComponent`, `PolyFlags`, `ZoneMask`, `RequiredBones`, `NetIndex`, `LightMap2D`, `TArray`,
 `ULocalPlayer`, `NavigationPointList`, ...), and the flag names `HasStack` and `ClassDefaultObject`.
 
-## Next
+## If it is taken up
 
 For each row: note the evidence (what in the data or in a published document shows it), or call the bytes unread and give their size
 only. `kGEngineAddress` is already `kEngineAddress`; the symbol map's names are gears1-decomp

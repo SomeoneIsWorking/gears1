@@ -76,9 +76,7 @@ cannot generate, build, or select the removed product.
 | Authenticated image/import validation | `shared/x360port`; exercised against Xenia `RawModule` by both its own runtime test and the Gears-addressed discriminator |
 | Independent comparison | Xenia oracle/hardware/binary evidence, never the old generated product |
 
-Epic's Unreal Engine 3 source is not used: agents do not read it, and nothing is
-taken from it, names included. What is known of the engine comes from the user's
-own game files, the running title and documentation Epic published.
+Epic's Unreal Engine 3 code never reaches a public repository.
 
 `docs/codemap.md` maps existing and target locations. `extern/gears1-decomp`
 ([gears1-decomp](https://github.com/SomeoneIsWorking/gears1-decomp)) holds what is known of the

@@ -22,4 +22,4 @@ performance gates must report dynarec selection and nonzero translated blocks.
 Gears owns exact title hashes, addresses, native subsystem policy, renderer behavior,
 and conformance scenarios. The future `shared/x360ue3` may own only independently
 authored UE3/Xbox interfaces that are proven from the executing boundary; it must not
-be created as an empty framework or use Epic's UE3 source, which is not read.
+be created as an empty framework or hold Epic's code. Epic's Unreal Engine 3 code never reaches a public repository.
