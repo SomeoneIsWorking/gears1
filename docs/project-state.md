@@ -6,7 +6,7 @@
 The decomp of this exact build is [gears1-decomp](https://github.com/SomeoneIsWorking/gears1-decomp), pinned at
 `extern/gears1-decomp`: symbol map, notes and RE frontier.
 
-Deferred: 2026-12-27, by the user. Nothing here is taken up until they say so.
+Shelved: 2026-12-27, by the user. Nothing here is taken up until they say so.
 
 | ID | Capability | State | Evidence or gap |
 |---|---|---|---|
